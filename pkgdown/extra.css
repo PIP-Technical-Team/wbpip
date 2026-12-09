@@ -56,3 +56,14 @@ th { color: var(--pip-ink); }
   .pip-orbit { width: min(100%, 360px); margin: auto; }
   .pip-hero .logo { width: 65px; margin-left: .65rem; }
 }
+
+/* Ecosystem map */
+.pip-map { padding: 1rem; background: #f0f5f6; border: 1px solid #d3dfe3; border-radius: .5rem; }
+.pip-map .pip-stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: .65rem; }
+.pip-map section { background: #fff; padding: .65rem .75rem; border-radius: .32rem; }
+.pip-map section h3 { font: 600 .95rem/1.4 "PIP Inter", system-ui, sans-serif; margin: 0 0 .35rem; }
+.pip-map section ul { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; padding: 0; margin: 0; }
+.pip-map section a { display: inline-block; padding: .16rem .36rem; border-radius: .25rem; font-size: .88rem; }
+.pip-map [aria-current="page"] { background: #102a43; color: #fff; font-weight: 600; text-decoration: none; }
+.pip-map section a:focus-visible { outline: 2px solid #196e78; outline-offset: 1px; }
+.pip-map .pip-map-flow { font-size: .9rem; margin: 0 0 .6rem; }
