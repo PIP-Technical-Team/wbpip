@@ -23,7 +23,7 @@ navbar:
       icon: fab fa-github fa-lg
       href: https://github.com/PIP-Technical-Team/wbpip
     ecosystem:
-      text: PIP ecosystem
+      text: MetaPIP · Ecosystem
       href: https://pip-technical-team.github.io/metapip/
   light_switch: false
   type: dark
