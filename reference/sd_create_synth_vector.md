@@ -66,5 +66,5 @@ str(res)
 #> Classes ‘data.table’ and 'data.frame':   100000 obs. of  2 variables:
 #>  $ welfare: num  2.36 2.36 2.36 2.36 2.36 ...
 #>  $ weight : num  1 1 1 1 1 1 1 1 1 1 ...
-#>  - attr(*, ".internal.selfref")=<pointer: 0x5862d00c7570> 
+#>  - attr(*, ".internal.selfref")=<pointer: 0x5cc3fd606570> 
 ```

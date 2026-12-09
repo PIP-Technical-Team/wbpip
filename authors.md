@@ -16,6 +16,10 @@
 
 - **Minh Cong Nguyen**. Contributor.
 
+- **Ronak Shah**. Contributor.
+
+- **Rossana Tatulli**. Contributor.
+
 - **World Bank**. Copyright holder.
 
 ## Citation
