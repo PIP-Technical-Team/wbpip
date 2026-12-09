@@ -1,0 +1,58 @@
+@font-face {
+  font-family: "PIP Inter";
+  src: url("https://pip-technical-team.github.io/metapip/fonts/inter.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PIP Serif";
+  src: url("https://pip-technical-team.github.io/metapip/fonts/source-serif.woff2") format("woff2");
+  font-weight: 400 650;
+  font-display: swap;
+}
+:root {
+  --pip-ink: #102a43;
+  --pip-accent: #19385B;
+  --pip-paper: #E9F1F8;
+}
+body { background: #fbfaf6; color: var(--pip-ink); font-family: "PIP Inter", system-ui, sans-serif; }
+.navbar { background-color: var(--pip-ink) !important; }
+.navbar .navbar-brand, .navbar .nav-link, .navbar small { color: #f4f8fb !important; }
+.navbar .navbar-toggler { background-color: #e4eff1; }
+h1, h2 { font-family: "PIP Serif", Georgia, serif; font-weight: 600; letter-spacing: -.035em; }
+h2 { margin-top: 2rem; }
+a { text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #167d84; outline-offset: 3px; }
+pre { background: #edf2f4; border: 1px solid #d6e0e5; border-radius: .4rem; }
+th { color: var(--pip-ink); }
+.pip-hero {
+  position: relative;
+  padding: clamp(1.35rem, 4vw, 3.5rem);
+  margin: 1.5rem 0 2rem;
+  background: var(--pip-paper);
+  border-top: 4px solid var(--pip-accent);
+  border-radius: .45rem;
+}
+.pip-hero .page-header { border: 0; margin: 0; padding: 0; min-height: 0; }
+.pip-hero h1 { font-size: clamp(2.2rem, 5vw, 4.35rem); line-height: 1.06; margin: 0 0 1rem; }
+.pip-hero .logo { float: right; width: clamp(60px, 14vw, 126px); height: auto; margin: 0 0 1rem 1.5rem; }
+.pip-kicker { color: var(--pip-accent); text-transform: uppercase; font-size: .85rem; font-weight: 700; letter-spacing: .07em; margin: 0 0 .8rem; }
+.pip-intro { font-size: 1.075rem; max-width: 62ch; }
+.pip-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1.2rem 0 0; }
+.pip-actions a { background: var(--pip-accent); color: white; font-weight: 600; padding: .55rem .95rem; border-radius: .32rem; text-decoration: none; }
+.pip-actions a:hover, .pip-actions a:focus-visible { text-decoration: underline; }
+.pip-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .85rem; }
+.pip-card { background: white; border: 1px solid #d4dfe3; border-top: 3px solid var(--card-color, var(--pip-accent)); padding: 1rem; border-radius: .35rem; }
+.pip-card img { float: right; width: 47px; height: auto; margin-left: .5rem; }
+.pip-card h3 { margin: 0 0 .35rem; font-size: 1.16rem; }
+.pip-card p { margin: 0; font-size: .93rem; }
+.pip-hub { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 1rem; }
+.pip-hub .logo { display: none; }
+.pip-orbit { position: relative; height: clamp(220px, 27vw, 360px); }
+.pip-orbit::before { content: ""; position: absolute; inset: 8%; border: 1px solid #b4d2ca; border-radius: 50%; }
+.pip-orbit img { position: absolute; left: var(--x); top: var(--y); width: var(--w); transform: translate(-50%, -50%); }
+@media (max-width: 700px) {
+  .pip-hub { grid-template-columns: 1fr; }
+  .pip-orbit { width: min(100%, 360px); margin: auto; }
+  .pip-hero .logo { width: 65px; margin-left: .65rem; }
+}
