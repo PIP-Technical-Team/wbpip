@@ -46,7 +46,7 @@
   </ul>
 </li>
 <li class="nav-item"><a class="nav-link" href="news/index.html">Changelog</a></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://pip-technical-team.github.io/metapip/">PIP ecosystem</a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://pip-technical-team.github.io/metapip/">MetaPIP · Ecosystem</a></li>
       </ul>
 <ul class="navbar-nav">
 <li class="nav-item"><form class="form-inline" role="search">
@@ -73,14 +73,25 @@ Poverty and inequality methods in R
 Compute PIP poverty and distributional statistics and see how the methods differ for survey microdata and grouped distributions.
 </p>
 <div class="pip-actions">
-<a href="#start-here">Start here</a><a href="reference/index.html">Function reference</a>
+<a href="#installation">Install</a><a href="#start-here">Start here</a><a href="reference/index.html">Function reference</a>
 </div>
+</div>
+<p>Use wbpip to compute poverty and inequality statistics from survey observations or distribution summaries. Start with the weighted Gini example for microdata. The guides cover grouped data and interpolation when individual records or exact survey years are unavailable.</p>
+<div class="section level2">
+<h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
+</h2>
+<p>The bundled sample datasets let you try the statistical methods without access to the PIP data store.</p>
+<div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="kw">if</span> <span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/ns-load.html" class="external-link">requireNamespace</a></span><span class="op">(</span><span class="st">"pak"</span>, quietly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"pak"</span><span class="op">)</span></span>
+<span><span class="fu">pak</span><span class="fu">::</span><span class="fu"><a href="https://pak.r-lib.org/reference/pak.html" class="external-link">pak</a></span><span class="op">(</span><span class="st">"PIP-Technical-Team/wbpip@PROD"</span>, dependencies <span class="op">=</span> <span class="cn">NA</span><span class="op">)</span></span>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://pip-technical-team.github.io/wbpip">wbpip</a></span><span class="op">)</span></span></code></pre></div>
+<p>For coordinated setup and pinned versions, see the <a href="https://pip-technical-team.github.io/metapip/articles/getting-started.html" class="external-link">MetaPIP setup guide</a>.</p>
 </div>
 <div class="section level2">
 <h2 id="start-here">Start here<a class="anchor" aria-label="anchor" href="#start-here"></a>
 </h2>
 <p>Start with a synthetic survey bundled with the package. The survey weights determine each observation’s contribution to the Gini coefficient.</p>
-<div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://pip-technical-team.github.io/wbpip">wbpip</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="reference/get_gini.html">get_gini</a></span><span class="op">(</span><span class="va">md_ABC_2000_income</span>, <span class="va">welfare</span>, <span class="va">weight</span><span class="op">)</span></span></code></pre></div>
 </div>
@@ -115,9 +126,66 @@ Work with years between two survey observations.
 </div>
 </div>
 <div class="section level2">
-<h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
+<h2 id="where-it-fits">Where it fits<a class="anchor" aria-label="anchor" href="#where-it-fits"></a>
 </h2>
-<p>For a coordinated installation, use the <a href="https://pip-technical-team.github.io/metapip/articles/getting-started.html" class="external-link">MetaPIP setup guide</a>.</p>
+<p>wbpip implements the estimation methods behind the platform. pipapi uses its computations, and pipster wraps some of its grouped-data methods in focused R functions.</p>
+<nav class="pip-map" aria-label="PIP ecosystem map"><p class="pip-map-flow">
+<strong>From inputs to indicators</strong> · Prepare data → Estimate indicators → Serve results
+</p>
+<div class="pip-stages">
+<section><h3>
+Prepare
+</h3>
+<ul>
+<li>
+<a href="https://pip-technical-team.github.io/pipaux/" class="external-link">pipaux</a>
+</li>
+<li>
+<a href="https://pip-technical-team.github.io/pipdata/" class="external-link">pipdata</a>
+</li>
+<li>
+<a href="https://pip-technical-team.github.io/pipload/" class="external-link">pipload</a>
+</li>
+</ul></section><section><h3>
+Estimate
+</h3>
+<ul>
+<li>
+<a href="https://pip-technical-team.github.io/wbpip/" aria-current="page">wbpip</a>
+</li>
+<li>
+<a href="https://pip-technical-team.github.io/pipster/" class="external-link">pipster</a>
+</li>
+</ul></section><section><h3>
+Serve
+</h3>
+<ul>
+<li>
+<a href="https://pip-technical-team.github.io/pipapi/" class="external-link">pipapi</a>
+</li>
+</ul></section><section><h3>
+Set up and coordinate
+</h3>
+<ul>
+<li>
+<a href="https://pip-technical-team.github.io/metapip/" class="external-link">metapip</a>
+</li>
+<li>
+<a href="https://pip-technical-team.github.io/pipfun/" class="external-link">pipfun</a>
+</li>
+<li>
+<a href="https://pip-technical-team.github.io/pipsystem/" class="external-link">pipsystem</a>
+</li>
+</ul></section><section><h3>
+Test separately
+</h3>
+<ul>
+<li>
+<a href="https://pip-technical-team.github.io/pipfaker/" class="external-link">pipfaker (in progress)</a>
+</li>
+</ul></section>
+</div>
+</nav>
 </div>
 
   </main><aside class="col-md-3"><div class="links">
