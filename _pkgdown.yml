@@ -1,20 +1,32 @@
 url: https://pip-technical-team.github.io/wbpip/
 template:
   bootstrap: 5
-  bottswatch: lux
   bslib:
-    primary: '#76ABDF'
+    primary: '#19385B'
+    navbar-bg: '#102a43'
 development:
   mode: auto
 navbar:
-  bg: primary
+  bg: dark
   structure:
-    right: github
+    right:
+    - search
+    - github
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+    - ecosystem
   components:
     github:
       icon: fab fa-github fa-lg
       href: https://github.com/PIP-Technical-Team/wbpip
-
+    ecosystem:
+      text: PIP ecosystem
+      href: https://pip-technical-team.github.io/metapip/
+  light_switch: false
+  type: dark
 reference:
 - title: Microdata
   contents:
@@ -31,7 +43,6 @@ reference:
   - gd_GHI_2009_income
   - gd_clean_data
   - gd_estimate_distribution
-
 - title: Lorenz Curve Validity Checks
   contents:
   - check_curve_validity_lb
@@ -51,12 +62,10 @@ reference:
   - get_lorenz
   - md_compute_lorenz
   - regres
-
 - title: Distributional and Poverty Statistics Algorithms
   contents:
   - use_lq_for_distributional
   - use_lq_for_poverty
-
 - title: Model Fitting and Statistics (Grouped Data)
   contents:
   - gd_compute_fit_lb
@@ -75,7 +84,6 @@ reference:
   - gd_compute_pov_severity_lq
   - gd_compute_watts_lb
   - gd_compute_watts_lq
-
 - title: Poverty and Inequality Measures
   contents:
   - fill_gaps
@@ -92,7 +100,6 @@ reference:
   - get_gini
   - md_compute_gini
   - prod_compute_pip_stats
-
 - title: Welfare Statistics
   contents:
   - deflate_welfare_mean
@@ -104,3 +111,7 @@ reference:
   - get_number_poor
   - get_palma_ratio
   - get_total_shortfall
+home:
+  title: Poverty and inequality methods in R
+  description: Compute PIP poverty and distributional statistics and see how the methods differ for
+    survey microdata and grouped distributions.
