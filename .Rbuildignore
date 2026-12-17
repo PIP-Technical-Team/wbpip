@@ -11,3 +11,5 @@
 ^docs$
 ^pkgdown$
 TEMP
+^AGENTS\.md$
+^CLAUDE\.md$
