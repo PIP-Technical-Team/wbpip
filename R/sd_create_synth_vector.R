@@ -151,6 +151,16 @@ sd_create_synth_vector <- function(welfare,
     model_used <- "Beta Lorenz"
   }
 
+  # The incomes average `mean` times L(1), the end point of the fitted
+  # curve. A quadratic fit ends at min(1, A + C) and is accepted from
+  # A + C >= 0.9, so its incomes can fall short of `mean` by up to 10%.
+  # Rescale so that the incomes average exactly `mean`: this divides the
+  # curve by its end point and leaves relative incomes unchanged. Skipped
+  # when an income is not finite, so that one bad value does not spoil all.
+  if (all(is.finite(welfare_s))) {
+    welfare_s <- welfare_s * mean / mean(welfare_s)
+  }
+
   if (verbose) {
     cli::cli_alert("Parameters used in {.field {model_used}} model")
     cli::cli_dl(c(A = A, B = B, C = C, mean = mean))
